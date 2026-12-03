@@ -19,7 +19,7 @@ int main(){
     for(ll i =0;i<n;i++){
         //cout<<curr<<endl;
         if(mp[ins[i]]>mp[curr]){
-        distance+= mp[ins[i]] - mp[curr];
+            distance+= mp[ins[i]] - mp[curr];
         }
         else{
             distance+= (6 - mp[curr])+mp[ins[i]];
