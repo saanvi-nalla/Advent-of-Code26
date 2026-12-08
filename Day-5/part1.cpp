@@ -1,8 +1,4 @@
-#include <iostream>
-#include <string>
-#include <vector>
-#include <unordered_set>
-#include <cmath>
+#include <bits/stdc++.h>
 #define ll long long
 using namespace std;
 int replace(int a,int b,int curr){
